@@ -6,174 +6,13 @@
 <title>Pratik Manusmare | Business Automation</title>
 <meta name="description" content="Business Automation & Data Operations Specialist: Airtable, Make.com, Google Sheets and Excel.">
 
-<style>:root{--lime:#e9f93a;--lime-d:#a9c11a;--ink:#14160f;--mut:#4b4f3f;--bg:#fbfff0;--peach:#f8b48a;--r:16px;--ease:cubic-bezier(.2,.7,.2,1)}
-*{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(180deg,var(--lime) 0,#f6ffd0 700px,var(--bg) 1500px,#f7f0ff 100%);line-height:1.6;overflow-x:hidden}
-img{max-width:100%;height:auto;display:block}
-h1,h2,h3,.btn,.nav,.pill,summary{font-family:"Playfair Display",Georgia,serif}
-.wrap{max-width:1120px;margin:0 auto;padding:64px 24px}
-.h-xl{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;font-weight:500}
-.h-xl span{display:block;font-size:.7em}
-.eyebrow{font-style:italic;color:var(--mut)}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 24px;background:rgba(233,249,58,.82);backdrop-filter:blur(10px);transition:box-shadow .3s}
-.nav.scrolled{box-shadow:0 4px 18px rgba(0,0,0,.08)}
-.brand{display:flex;gap:10px;align-items:center;color:inherit;text-decoration:none;font-weight:600}
-nav{display:flex;gap:26px;align-items:center}
-.link{position:relative;color:inherit;text-decoration:none;transition:color .25s}
-.link::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
-.link:hover,.link.on{color:#5d6d00}
-.link:hover::after,.link.on::after{transform:scaleX(1);transform-origin:left}
-.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
-.burger i{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.3s}
-
-/* buttons */
-.btn{position:relative;overflow:hidden;display:inline-block;padding:12px 28px;border:2px solid var(--ink);border-radius:999px;background:linear-gradient(120deg,var(--ink) 50%,transparent 50%) 100% 0/220% 100%;color:var(--ink);font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-position .45s var(--ease),color .3s,transform .25s var(--ease),box-shadow .25s}
-.btn-sm{padding:7px 18px;font-size:.92rem}
-.btn::before{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg)}
-.btn:hover{background-position:0 0;color:var(--lime);transform:translateY(-3px) scale(1.04);box-shadow:0 10px 22px rgba(20,22,15,.25)}
-.btn:hover::before{left:130%;transition:left .7s}
-.btn:active{transform:translateY(0) scale(.96);box-shadow:0 2px 6px rgba(20,22,15,.25);transition-duration:.08s}
-:focus-visible{outline:3px solid #5d6d00;outline-offset:3px;border-radius:6px}
-
-/* hero / about */
-.hero{text-align:center;padding:70px 24px 20px}
-.hero h1{font-size:clamp(2.2rem,6.5vw,4.6rem);font-weight:500;line-height:1.1}
-.hero em{font-style:normal}
-.hero-art{margin:28px auto 0;width:min(420px,80%)}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.about p{font-size:1.05rem;color:var(--mut)}
-.about h2{margin-bottom:20px}
-.float{animation:float 6s ease-in-out infinite}
-@keyframes float{50%{transform:translateY(-10px)}}
-
-/* showcase */
-.showcase{display:grid;gap:10px;padding-top:20px}
-.caption{font-size:1rem;color:var(--mut);max-width:560px;margin-top:28px}
-.caption.right{margin-left:auto;text-align:right}
-.row{display:flex;align-items:center;gap:28px}
-.row.rev{flex-direction:row-reverse}
-.card-img{flex:1.5;min-width:0;border-radius:var(--r);box-shadow:0 14px 36px rgba(90,110,0,.18);transition:transform .45s var(--ease),box-shadow .45s}
-.card-img:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 22px 48px rgba(90,110,0,.28)}
-.man{flex:1;min-width:0;max-width:340px}
-
-/* solutions */
-.sol-head{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:32px}
-.pill{border:1.5px solid var(--ink);border-radius:999px;padding:4px 14px;font-size:.8rem}
-.sol{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center}
-.steps{background:#fff;border-radius:var(--r);padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.07);display:grid;gap:22px}
-.steps{transition:box-shadow .35s}.step{display:flex;gap:18px}.step b{font-size:1.8rem;font-weight:400;font-family:Georgia,serif}
-.step p{color:var(--mut);font-size:.95rem}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px;align-items:end}
-.duo .char{margin:auto;width:fit-content}.duo .char img{max-height:380px;width:auto}
-
-/* services */
-.svc-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
-.svc-head>div{max-width:480px}.svc-head h2{margin:6px 0 14px}.svc-head .char{width:min(260px,40%)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.svc{padding:28px 24px;border-radius:var(--r);min-height:190px;transition:transform .35s var(--ease),box-shadow .35s}
-.svc:hover{transform:translateY(-8px);box-shadow:0 18px 36px rgba(0,0,0,.14)}
-.svc h3{font-size:1.25rem;margin-bottom:10px;font-weight:600}
-.s1{background:linear-gradient(180deg,var(--lime),#f6ffc9)}
-.s2{background:linear-gradient(180deg,var(--peach),#fde6cc)}
-.svc p{font-size:.95rem;color:#2b2d22}
-
-/* connect */
-.connect{background:linear-gradient(180deg,#fbb48b,#fde4c6);text-align:center}
-.sub{margin:12px 0 36px;color:#5a3a22}
-.ways{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.way{background:rgba(255,255,255,.82);border-radius:var(--r);padding:22px 16px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:space-between;transition:transform .35s var(--ease),box-shadow .35s}
-.way:hover{transform:translateY(-6px);box-shadow:0 16px 32px rgba(0,0,0,.15)}
-.way p{font-size:.9rem;color:var(--mut)}
-.logo{font:700 1.6rem/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.5px}
-.li{color:#0a66c2}.li b{background:#0a66c2;color:#fff;border-radius:4px;padding:0 4px;margin-left:2px}
-.fv{color:#1dbf73}.fv i{font-style:normal}.fm{color:#d4272b}.em{color:#333}
-.form{max-width:520px;margin:36px auto 0;background:#fff;border-radius:var(--r);padding:26px;display:none;text-align:left;gap:14px;box-shadow:0 14px 34px rgba(0,0,0,.12)}
-.form.open{display:grid;animation:pop .4s var(--ease)}
-@keyframes pop{from{opacity:0;transform:translateY(14px)}}
-.form label{display:grid;gap:4px;font-size:.9rem}
-.form input,.form textarea{font:inherit;padding:10px 12px;border:1.5px solid #cfd3bd;border-radius:10px;transition:border-color .25s,box-shadow .25s}
-.form input:focus,.form textarea:focus{outline:0;border-color:var(--lime-d);box-shadow:0 0 0 4px rgba(169,193,26,.25)}
-.form .invalid{border-color:#d4272b}
-.status{min-height:1.2em;font-size:.9rem}
-.cta{margin-top:44px;font-size:1.05rem}.cta b{font-size:1.2rem}
-
-/* faq */
-.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;margin-top:32px;align-items:start}
-details{background:rgba(255,255,255,.7);border-radius:12px;padding:16px 20px;transition:box-shadow .3s,background .3s}
-details:hover,details[open]{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.08)}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary::after{content:"+";transition:transform .3s}
-details[open] summary::after{transform:rotate(45deg)}
-details p{margin-top:10px;color:var(--mut)}
-
-/* footer */
-.foot{background:linear-gradient(180deg,#f7f0ff,var(--lime))}
-.foot-in{display:grid;grid-template-columns:1.2fr .6fr 1fr;gap:24px;align-items:end}
-.plant{width:150px;justify-self:center}
-.contact{display:grid;gap:6px;justify-items:end;font-size:.95rem}
-.social{display:flex;gap:14px;margin-top:10px}
-.social a{width:40px;height:40px;display:grid;place-items:center;transition:transform .3s var(--ease)}
-.social a:hover{transform:translateY(-4px) scale(1.15)}
-.social svg{width:30px;fill:var(--ink)}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.in{opacity:1;transform:none}
-.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}
-
-/* responsive */
-@media(max-width:900px){
-.ways{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr 1fr}
-.foot-in{grid-template-columns:1fr 1fr}.plant{display:none}
-}
-@media(max-width:720px){
-.burger{display:block}
-nav{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:16px;padding:22px;background:var(--lime);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.3s}
-nav.open{transform:none;opacity:1;pointer-events:auto}
-.burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
-.burger[aria-expanded=true] i:nth-child(2){opacity:0}
-.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.about,.sol,.duo,.faq-grid,.grid,.ways{grid-template-columns:1fr}
-.row,.row.rev{flex-direction:column}.man{max-width:260px}
-.caption.right{text-align:left;margin-left:0}
-.svc-head{flex-direction:column;align-items:flex-start}
-.foot-in{grid-template-columns:1fr}.contact{justify-items:start}
-.wrap{padding:44px 20px}
-}
-@media(prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01ms!important}
-.reveal{opacity:1;transform:none}
-}
-
-/* interactive characters */
-.char{position:relative;display:block}.char.on{z-index:30}
-.char img{width:100%;transform:translate(calc(var(--mx,0)*5px + var(--lean,0)*8px + var(--px,0px)),calc(var(--my,0)*3px + var(--py,0px))) rotate(calc(var(--mx,0)*3deg + var(--lean,0)*var(--lr,1.5deg))) scale(var(--s,1));transition:transform .4s var(--ease)}
-.char.on img{--s:1.05}.k-point img{--lr:3.5deg}
-.ci{display:block;transform-origin:50% 100%;will-change:transform;animation:var(--k,fl) var(--t,6s) ease-in-out infinite;animation-delay:var(--d,0s)}
-.char.off .ci{animation-play-state:paused}
-.k-float .ci{--k:fl;--t:6.5s}.k-work .ci{--k:wk;--t:3.4s}.k-point .ci{--k:pt;--t:5.5s}.k-shake .ci{--k:sh;--t:4.2s}.k-sway .ci{--k:sw;--t:5s}
-@keyframes fl{50%{transform:translateY(-10px) rotate(.8deg)}}
-@keyframes wk{25%{transform:translateY(-2px) rotate(-.4deg)}75%{transform:translateY(1px) rotate(.4deg)}}
-@keyframes pt{50%{transform:rotate(1.2deg) translateY(-3px)}}
-@keyframes sh{50%{transform:translateY(-5px)}}
-@keyframes sw{50%{transform:rotate(2.2deg)}}
-.bubble{position:absolute;left:50%;bottom:calc(100% - 4px);width:max-content;max-width:min(230px,70vw);padding:9px 14px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:14px;font:600 .85rem/1.35 "Playfair Display",Georgia,serif;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.14);opacity:0;transform:translate(calc(-50% + var(--bx,0px)),10px) scale(.96);pointer-events:none;transition:opacity .3s,transform .35s var(--ease)}
-.char.on .bubble{opacity:1;transform:translate(calc(-50% + var(--bx,0px)),0) scale(1)}
-.bubble::after{content:"";position:absolute;left:calc(50% - var(--bx,0px));bottom:-6px;width:10px;height:10px;background:#fff;border:1.5px solid var(--ink);border-top:0;border-left:0;transform:translateX(-50%) rotate(45deg)}
-.char.below .bubble{bottom:auto;top:calc(100% - 4px)}
-.char.below .bubble::after{bottom:auto;top:-6px;border:1.5px solid var(--ink);border-bottom:0;border-right:0}
-.card-img.hl{transform:translateY(-6px) scale(1.02);box-shadow:0 0 0 4px var(--lime),0 22px 48px rgba(90,110,0,.3)}
-.steps.hl{box-shadow:0 0 0 4px var(--lime),0 14px 34px rgba(0,0,0,.12)}
-.grid.hl .svc{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,.12)}
-:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="top">
   <a href="#top" class="brand"><img src="image-01.webp" alt="" width="34" height="34"><span>Pratik Manusmare</span></a>
-  <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  <button class="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><i></i><i></i><i></i></button>
   <nav id="menu">
     <a class="link" href="#about">About</a>
     <a class="link" href="#solutions">Solutions</a>
@@ -183,7 +22,7 @@ html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01ms!i
   </nav>
 </header>
 
-<main>
+<main id="main">
 <section class="hero">
   <h1 class="reveal">Business Automation<br><em>“Design the future”</em></h1>
   <span class="char k-float hero-art" tabindex="0" data-kind="float" data-say="Hi! Let me show you what I can help with." data-par><span class="ci"><img src="image-02.webp" alt="Illustration of Pratik working with colleagues" width="420" height="276"></span></span>
@@ -252,15 +91,16 @@ html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01ms!i
     <div class="ways">
       <article class="way reveal"><div class="logo li">Linked<b>in</b></div><p>Let's connect professionally.</p><a class="btn" href="https://www.linkedin.com/in/pratik-manusmare-a8594127a/" target="_blank" rel="noopener noreferrer">Hire Me</a></article>
       <article class="way reveal d1"><div class="logo fv">fiverr<i>.</i></div><p>Hire Me on Fiverr<br>Explore my freelance services.</p><a class="btn" href="https://www.fiverr.com/s/qb5Wory" target="_blank" rel="noopener noreferrer">Get Started</a></article>
-      <article class="way reveal d2"><div class="logo fm">Fill Mistake!</div><p>Share your requirements<br>Send Inquiry</p><a class="btn" href="#form" data-open-form>Send Inquiry</a></article>
+      <article class="way reveal d2"><div class="logo fm">Project Inquiry</div><p>Share your requirements<br>Send Inquiry</p><a class="btn" href="#form" data-open-form>Send Inquiry</a></article>
       <article class="way reveal d3"><div class="logo em">Email</div><p>Email Me · Reach out to me directly.</p><a class="btn" href="mailto:pratikmanusmare55@gmail.com">Send Email</a></article>
     </div>
     <form id="form" class="form reveal" novalidate>
+      <p>Complete the details to open an email draft. No message is sent automatically.</p>
       <h3>Project Inquiry</h3>
       <label>Name<input name="name" required autocomplete="name"></label>
       <label>Email<input name="email" type="email" required autocomplete="email"></label>
       <label>Project details<textarea name="msg" rows="4" required></textarea></label>
-      <button class="btn" type="submit">Send Inquiry</button>
+      <button class="btn" type="submit">Prepare email</button>
       <p class="status" role="status"></p>
     </form>
     <p class="cta reveal">Have a Project in Mind?<br><b>Let's Turn Your Ideas Into Practical Business Solutions.</b><br><a class="link" href="#form" data-open-form>Let's Build Something Great Together!</a></p>
@@ -293,98 +133,6 @@ html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01ms!i
     </div>
   </div>
 </footer>
-<script>(() => {
-  const $ = (s, c = document) => [...c.querySelectorAll(s)];
-
-  // Sticky nav shadow
-  const nav = document.querySelector('.nav');
-  addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), { passive: true });
-
-  // Mobile menu
-  const burger = document.querySelector('.burger'), menu = document.getElementById('menu');
-  const setMenu = open => { menu.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); };
-  burger.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
-  $('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
-  addEventListener('keydown', e => e.key === 'Escape' && setMenu(false));
-
-  // Scroll reveal
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-  }), { threshold: .12 });
-  $('.reveal').forEach(el => io.observe(el));
-
-  // Active nav link
-  const links = $('nav .link');
-  const so = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id));
-  }), { rootMargin: '-45% 0px -50% 0px' });
-  $('main section[id]').forEach(s => so.observe(s));
-
-  // Placeholder links: replace data-placeholder with real URLs later
-  $('a[data-placeholder]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault();
-    alert('Placeholder: add your ' + a.dataset.placeholder + ' in index.html');
-  }));
-
-  // Inquiry form (frontend only; connect to a backend/form service later)
-  const form = document.getElementById('form'), status = form.querySelector('.status');
-  $('[data-open-form]').forEach(a => a.addEventListener('click', e => {
-    e.preventDefault(); form.classList.add('open');
-    form.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    setTimeout(() => form.querySelector('input').focus({ preventScroll: true }), 500);
-  }));
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    let ok = true;
-    $('input,textarea', form).forEach(f => {
-      const bad = !f.value.trim() || (f.type === 'email' && !/^\S+@\S+\.\S+$/.test(f.value));
-      f.classList.toggle('invalid', bad); ok = ok && !bad;
-    });
-    status.textContent = ok ? 'Thanks! Your inquiry is ready to send (demo: no backend connected yet).' : 'Please complete all fields with valid details.';
-    if (ok) form.reset();
-  });
-})();
-
-// Interactive characters
-(() => {
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
-  const chars = [...document.querySelectorAll('.char')]; let open = null, timer, raf, raf2;
-  const target = c => { const s = c.dataset.target; return !s ? null : s === 'row' ? c.closest('.row')?.querySelector('.card-img') : document.querySelector(s); };
-  const reset = c => { const i = c.querySelector('img'); ['--mx', '--my', '--lean'].forEach(p => i.style.removeProperty(p)); };
-  const hide = c => { c.classList.remove('on'); target(c)?.classList.remove('hl'); reset(c); if (open === c) open = null; };
-  const show = c => {
-    if (open && open !== c) hide(open); open = c;
-    const b = c.querySelector('.bubble'); b.style.setProperty('--bx', '0px'); c.classList.remove('below');
-    const r = b.getBoundingClientRect(), vw = innerWidth;
-    b.style.setProperty('--bx', (r.left < 8 ? 8 - r.left : r.right > vw - 8 ? vw - 8 - r.right : 0) + 'px');
-    if (r.top < 70) c.classList.add('below');
-    c.classList.add('on');
-    const t = target(c);
-    if (t) { t.classList.add('hl'); if (!reduce) { const a = c.getBoundingClientRect(), d = t.getBoundingClientRect(); c.querySelector('img').style.setProperty('--lean', d.left + d.width / 2 > a.left + a.width / 2 ? 1 : -1); } }
-  };
-  chars.forEach((c, i) => {
-    const b = document.createElement('span'); b.className = 'bubble'; b.setAttribute('aria-hidden', 'true'); b.textContent = c.dataset.say; c.appendChild(b);
-    c.setAttribute('role', 'img'); c.setAttribute('aria-label', c.dataset.say);
-    c.querySelector('.ci').style.setProperty('--d', -(i * 1.7) + 's');
-    c.addEventListener('pointerenter', e => e.pointerType === 'mouse' && show(c));
-    c.addEventListener('pointerleave', e => e.pointerType === 'mouse' && hide(c));
-    c.addEventListener('pointermove', e => {
-      if (e.pointerType !== 'mouse' || reduce) return; cancelAnimationFrame(raf);
-      raf = requestAnimationFrame(() => { const r = c.getBoundingClientRect(), s = c.querySelector('img').style;
-        s.setProperty('--mx', ((e.clientX - r.left) / r.width - .5) * 2); s.setProperty('--my', ((e.clientY - r.top) / r.height - .5) * 2); });
-    });
-    c.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') return; c.classList.contains('on') ? hide(c) : show(c); clearTimeout(timer); timer = setTimeout(() => hide(c), 3200); });
-    c.addEventListener('focus', () => show(c)); c.addEventListener('blur', () => hide(c));
-  });
-  addEventListener('keydown', e => e.key === 'Escape' && open && hide(open));
-  document.addEventListener('pointerdown', e => open && !e.target.closest('.char') && hide(open));
-  const vis = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('off', !e.isIntersecting)), { rootMargin: '100px' });
-  chars.forEach(c => vis.observe(c));
-  // very subtle page-level parallax for a few characters
-  if (fine && !reduce) addEventListener('pointermove', e => { cancelAnimationFrame(raf2); raf2 = requestAnimationFrame(() => {
-    const nx = (e.clientX / innerWidth - .5) * 2, ny = (e.clientY / innerHeight - .5) * 2;
-    chars.forEach(c => { if (c.hasAttribute('data-par') && !c.classList.contains('off')) { const s = c.querySelector('img').style; s.setProperty('--px', nx * 6 + 'px'); s.setProperty('--py', ny * 4 + 'px'); } }); }); }, { passive: true });
-})();
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>
